@@ -1,0 +1,1 @@
+export type orderStatus = "received" | "shipped" | "in transit" | "delivered" | "canceled";

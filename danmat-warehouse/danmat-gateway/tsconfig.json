@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    /* --- Module & Target Architecture --- */
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "resolvePackageJsonExports": true,
+    
+    /* --- NestJS Framework Requirements --- */
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    /* --- Enterprise Strictness & Safety --- */
+    "strict": true,
+    "noImplicitReturns": true,
+    "noUncheckedIndexedAccess": true,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* --- Emit & Build Optimization --- */
+    "declaration": true,
+    "sourceMap": true,
+    "incremental": true,
+    "removeComments": true,
+    "skipLibCheck": true,
+    
+    /* --- Paths & Output --- */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "typeRoots": ["./node_modules/@types", "./src/types", "jest"]
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
