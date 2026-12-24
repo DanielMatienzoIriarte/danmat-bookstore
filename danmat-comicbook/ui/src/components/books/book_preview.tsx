@@ -6,9 +6,9 @@ const BookPreview = (book: bookInterface & { onDetailClick?: () => void }) => {
   const path = `book/${book.id}`;
   
   return (
-    <div className="templatemo_product_box">
+    <div className="template_product_box">
       <h1>{book.name}  <span>(by Best Author)</span></h1>
-      <img src="images/templatemo_image_01.jpg" alt="image" />
+      <img src="images/template_image_01.jpg" alt="image" />
       <div className="product_info">
         <p>{book.description}</p>
 

@@ -27,7 +27,7 @@ const RenderAllBooks = () =>
   return (
     books && 
     <>
-      <div className="templatemo_content">
+      <div className="template_content">
         <RenderBooks books={books} />
         <div className="cleaner_with_height">&nbsp;</div>
       </div>

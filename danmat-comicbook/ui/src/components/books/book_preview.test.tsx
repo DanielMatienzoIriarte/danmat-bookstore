@@ -26,7 +26,7 @@ describe("BookPreview Component", () => {
     expect(screen.getByText("Comic Book Desc.")).toBeInTheDocument();
 
     const img = screen.getByRole("img");
-    expect(img).toHaveAttribute("src", "images/templatemo_image_01.jpg");
+    expect(img).toHaveAttribute("src", "images/template_image_01.jpg");
     expect(img).toHaveAttribute("alt", "image");
   });
 

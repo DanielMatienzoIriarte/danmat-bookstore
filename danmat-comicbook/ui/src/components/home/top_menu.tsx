@@ -13,7 +13,7 @@ const TopMenu = () =>
 
   return (
     <>
-      <div className="templatemo_menu">
+      <div className="template_menu">
         <nav>
           <ul>
             <li>

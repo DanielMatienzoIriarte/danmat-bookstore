@@ -1,11 +1,3 @@
-/*
-CSS Credit: http://www.templatemo.com/
-*/
-
-/* 
-Book Store Template 
-http://www.templatemo.com/preview/templatemo_086_book_store 
-*/
 @import url('bootstrap/dist/css/bootstrap.min.css');
 
 body {
@@ -65,7 +57,7 @@ img {
 	width: 100px;
 	padding: 4px 0 5px 0;
 	margin-bottom: 10px; 
-	background: url(images/templatemo_btn_02.jpg) no-repeat;
+	background: url(images/template_btn_02.jpg) no-repeat;
 	color: #FFFFFF;
 	font-weight: bold;
 	text-decoration: none;
@@ -78,40 +70,40 @@ img {
 	width: 100px;
 	padding: 4px 0 5px 0;
 	margin-bottom: 10px; 
-	background: url(images/templatemo_btn_01.jpg) no-repeat;
+	background: url(images/template_btn_01.jpg) no-repeat;
 	color: #ffffff;
 	font-weight: bold;
 	text-decoration: none;
 }
 
-.templatemo_container{
+.template_container{
 	width: 960px;
 	margin: 0 auto;
 	padding: 0 10px;
-	background: #1c1c1b url(images/templatemo_bg.jpg) repeat-y;
+	background: #1c1c1b url(images/template_bg.jpg) repeat-y;
 }
 
 
 /* menu */
 
-.templatemo_menu {
+.template_menu {
 	clear: both;
 	/* width: 960px; */
 	height: 45px;
-	background: url(images/templatemo_menu_bg.jpg) no-repeat;
+	background: url(images/template_menu_bg.jpg) no-repeat;
 }
 
-.templatemo_menu ul {
+.template_menu ul {
 	padding: 13px 0 0 0;
 	margin: 0;
 	list-style: none;
 }
 
-.templatemo_menu ul li{
+.template_menu ul li{
 	display: inline;
 }
 
-.templatemo_menu ul li a{
+.template_menu ul li a{
 	float: left;
 	padding: 0 20px;
 	font-size: 12px;
@@ -121,31 +113,31 @@ img {
 	color: #969547;
 }
 
-.templatemo_menu li a:hover, .templatemo_menu li .current{
+.template_menu li a:hover, .template_menu li .current{
 	color: #fcf88e;
 }
 
-.templatemo_menu li.last_menu_item {
+.template_menu li.last_menu_item {
 	float:right;
 }
 
 /* end of menu*/
 
 /* header */
-.templatemo_header {
+.template_header {
 	clear: both;
 	/* width: 960px; */
 	height: 260px;
 	padding: 0;
 	margin: 0;
-	background: url(images/templatemo_header_bg.jpg) no-repeat;
+	background: url(images/template_header_bg.jpg) no-repeat;
 }
 
-.templatemo_header a,a:hover {
+.template_header a,a:hover {
 	color: #ffffff;
 }
 
-.templatemo_header .templatemo_special_offers {
+.template_header .template_special_offers {
 	float: left;
 	font-size: 14px;	
 	margin-top: 95px;
@@ -153,30 +145,30 @@ img {
 	width: 180px;
 }
 
-.templatemo_special_offers a {
+.template_special_offers a {
 	font-size: 12px;
 }
 
-.templatemo_special_offers  p {
+.template_special_offers  p {
 	margin: 0 0 20px 0;
 }
-.templatemo_special_offers p span {
+.template_special_offers p span {
 	font-size: 18px;
 }
 
-.templatemo_header .templatemo_new_books {
+.template_header .template_new_books {
 	float: left;
 	margin-top: 90px;	
 	margin-left: 55px;
 	width: 180px;
 }
 
-.templatemo_new_books ul {
+.template_new_books ul {
 	 margin: 0 0 10px 0;
 	 padding: 0 0 0 20px;
 }
 
-.templatemo_new_books li {
+.template_new_books li {
 	 margin: 0;
 	 padding: 0; 
 }
@@ -186,13 +178,13 @@ img {
 
 
 /* content */
-.templatemo_content {
+.template_content {
 	clear: both;
 	margin:50px 0;
 	padding: 0 20px;
 }
 
-.templatemo_content .templatemo_content_left {
+.template_content .template_content_left {
 	float: left;
 	width: 188px;
 	padding: 10px;
@@ -200,20 +192,20 @@ img {
 	border: 1px solid #212120;
 }
 
-.templatemo_content .templatemo_content_right {
+.template_content .template_content_right {
 	float: right;
 	width: 670px;
 }
 
 
-.templatemo_content_left .templatemo_content_left_section{
+.template_content_left .template_content_left_section{
 	clear: both;
 	padding-bottom: 10px;
 	border-bottom: 1px solid #2b2b2a;
 	margin-bottom: 20px;
 }
 
-.templatemo_content_left_section h1 {
+.template_content_left_section h1 {
 	font-size: 14px;
 	color: #cbc750;
 	padding: 0 0 5px 0;
@@ -221,27 +213,27 @@ img {
 	border-bottom: 1px dotted #cbc750;
 }
 
-.templatemo_content_left_section ul {
+.template_content_left_section ul {
 	padding: 0;
 	margin: 0;
 }
 
-.templatemo_content_left_section ul li{
+.template_content_left_section ul li{
 	padding: 0 0 3px 10px;	
 	list-style: none;
 }
 
-.templatemo_content_left_section ul li a{
+.template_content_left_section ul li a{
 	font-weight: normal;
 	text-decoration: none;
 	color: #969547;
 }
 
-.templatemo_content_left_section li a:hover, .templatemo_content_left_section li .current{
+.template_content_left_section li a:hover, .template_content_left_section li .current{
 	color: #fcf88e;
 }
 
-.templatemo_content_right .templatemo_product_box {
+.template_content_right .template_product_box {
 	float: left;
 	width: 303px;
 	height: 210px;
@@ -249,59 +241,59 @@ img {
 	border: 1px solid #333;
 }
 
-.templatemo_content_right h1 {
+.template_content_right h1 {
 	padding: 10px;
 	margin: 0 0 20px 0;
 	font-size: 15px;
 	color: #cbc750;
-	background: url(images/templatemo_h1_bg.jpg);
+	background: url(images/template_h1_bg.jpg);
 }
 
-.templatemo_content_right h2 {
+.template_content_right h2 {
 	padding: 0 0 0 0;
 	margin: 0 0 20px 0;
 	font-size: 12px;
 	color: #e6e154;
 }
 
-.templatemo_content_right h3 {
+.template_content_right h3 {
 	padding: 0;
 	margin: 0 0 20px 0;
 	font-size: 18px;
 	color: #85391f;
 }
 
-.templatemo_content_right ul {
+.template_content_right ul {
 	margin: 0 0 20px 0;
 	padding: 0 0 0 20px;
 	list-style: none;
 }
 
-.templatemo_content_right li {
+.template_content_right li {
 	padding: 0 0 3px 0;
 }
 
-.templatemo_content_right .image_panel {
+.template_content_right .image_panel {
 	float: left;
 	width: 100px;
 	margin-right: 20px;
 }
 
-.templatemo_content_right p {
+.template_content_right p {
 	text-align: justify;
 	padding: 0 0 8px 0;
 }
 
-.templatemo_product_box h1 span {
+.template_product_box h1 span {
 	font-weight: normal;
 }
 
-.templatemo_product_box img {
+.template_product_box img {
 	float: left;
 	margin-right: 20px;
 }
 
-.templatemo_product_box .product_info {
+.template_product_box .product_info {
 	float: left;
 	width: 180px;
 }
@@ -313,7 +305,7 @@ img {
 /* end of content */
 
 /* footer */
-.templatemo_footer {
+.template_footer {
 	clear: both;
 	/* width: 960px; */
 	padding: 20px 0px 20px 0;
@@ -323,7 +315,7 @@ img {
 	background-color: #111110;
 }
 
-.templatemo_footer a{
+.template_footer a{
 	color: #fff;
 	font-weight: normal;
 }

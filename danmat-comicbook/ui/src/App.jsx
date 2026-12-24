@@ -23,7 +23,7 @@ const App = () => {
   return (
     <BrowserRouter>
       <AuthProvider>
-        <Container className="templatemo_container">
+        <Container className="template_container">
           <Row>
             <Col>
               <Header />
@@ -31,7 +31,7 @@ const App = () => {
             </Col>
           </Row>
 
-          <Row className="templatemo_content">
+          <Row className="template_content">
             <Col>
               <LeftContent />
             </Col>

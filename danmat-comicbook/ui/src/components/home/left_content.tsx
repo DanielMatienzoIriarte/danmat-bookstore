@@ -5,7 +5,7 @@ import LeftContentCertifications from './left_content_certifications';
 const LeftContent = () =>
 {
   return (
-    <div className="templatemo_content_left">
+    <div className="template_content_left">
       <BooksCategories />
       <LeftContentCertifications />
     </div>

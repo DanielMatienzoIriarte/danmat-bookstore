@@ -38,7 +38,7 @@ const BooksCategories = () =>
   }
 
   return (
-    <div className="templatemo_content_left_section">
+    <div className="template_content_left_section">
       <h1>Categories</h1>
       {categories.length === 0 ? (
         <p>No categories found.</p>

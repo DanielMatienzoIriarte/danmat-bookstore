@@ -44,11 +44,11 @@ const BookDetail = () => {
   }
 
   return (
-    <div className="templatemo_product_box_detail">
+    <div className="template_product_box_detail">
       <h1>{book.name}</h1>
       
       <div className="image_panel">
-        <img src="/images/templatemo_image_01.jpg" alt={book.name} />
+        <img src="/images/template_image_01.jpg" alt={book.name} />
       </div>
 
       <div className="book_meta">

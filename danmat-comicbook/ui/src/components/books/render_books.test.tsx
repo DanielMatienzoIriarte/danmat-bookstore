@@ -54,7 +54,7 @@ describe("RenderBooks Component", () => {
       </MemoryRouter>
     );
 
-    const wrapper = container.querySelector(".templatemo_content_right");
+    const wrapper = container.querySelector(".template_content_right");
     expect(wrapper).toBeInTheDocument();
     expect(screen.queryByTestId(/book-item-/)).not.toBeInTheDocument();
   });
@@ -63,7 +63,7 @@ describe("RenderBooks Component", () => {
     // @ts-ignore - testing runtime resilience against null
     const { container } = render(<RenderBooks books={null} />);
     
-    const wrapper = container.querySelector(".templatemo_content_right");
+    const wrapper = container.querySelector(".template_content_right");
     expect(wrapper).toBeInTheDocument();
     expect(wrapper?.children.length).toBe(0);
   });
