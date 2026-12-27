@@ -15,8 +15,8 @@
     "typeorm-run-seeders": "npx ts-node ./node_modules/typeorm-extension/bin/cli.cjs seed:run -d src/config/data-source.ts"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Daniel I. Matienzo Iriarte",
+  "license": "MIT",
   "description": "",
   "dependencies": {
     "@types/bcrypt": "^6.0.0",

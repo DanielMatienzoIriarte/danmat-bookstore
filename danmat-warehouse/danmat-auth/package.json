@@ -15,8 +15,8 @@
     "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Daniel I. Matienzo Iriarte",
+  "license": "MIT",
   "dependencies": {
     "@fastify/autoload": "^6.0.0",
     "@fastify/cookie": "^11.1.2",
